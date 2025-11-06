@@ -1,0 +1,372 @@
+/* إعدادات عامة */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #063b5b;
+  color: #f0f0f0;
+  line-height: 1.8;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+/* شريط التنقل */
+nav {
+  background-color: #004f8cd7;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+
+}
+  @media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00c3ff;
+}
+
+/* القسم الرئيسي */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+/* الصورة الشخصية */
+.main img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  margin-bottom: 40px;
+  transition: transform 0.2s ease;
+}
+
+.main img:hover {
+  transform: scale(1.3);
+}
+
+/* المحتوى */
+.content {
+  max-width: 750px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.content h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #00c3ff;
+  border-bottom: 2px solid #00c3ff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* الفقرات */
+.content p {
+  margin-bottom: 30px;
+}
+
+/* الفواصل بين الأقسام */
+.content > div:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 25px;
+  margin-bottom: 40px;
+}
+
+/* قائمة الصفات */
+.personality ul {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+/* الاقتباس */
+.quote {
+  margin-top: 40px;
+  font-style: italic;
+  color: #cccccc;
+  font-size: 20px;
+}
+
+/* تأثير الظهور التدريجي بدون JavaScript */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* تحريك ناعم من الأسفل للأعلى */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =============courses================ */
+/* معرض الصور */
+.project-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+  .project-gallery img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+.project-gallery img {
+  width: 400px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.project-gallery img:hover {
+  transform: scale(1.5);
+}
+
+/* زر معاينة المشروع */
+.project-link {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.project-link a {
+  display: inline-block;
+  background-color: #00c3ff;
+  color: #063b5b;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 17px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+@media (max-width: 768px) {
+  .cv-button, .social-btn {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+}
+
+.project-link a:hover {
+  background-color: #0099cc;
+  transform: scale(1.5);
+}
+video{
+  width: 400px;
+  height: 400px;
+  
+}
+/* قسم الخبرات العملية */
+.experience-section {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.experience-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #00c3ff;
+  border-bottom: 2px solid #00c3ff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.experience-entry {
+  margin-bottom: 40px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.experience-entry h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #f0f0f0;
+}
+
+.experience-entry p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+/* تأثير الظهور التدريجي */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* القسم العام */
+.content {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* العناوين */
+.content h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #00c3ff;
+  border-bottom: 2px solid #00c3ff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.content h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #f0f0f0;
+}
+
+/* الفقرات */
+.content p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* الفواصل */
+.content hr {
+  border: 0.5px solid rgba(255, 255, 255, 0.2);
+  margin: 40px auto;
+  width: 80%;
+}
+
+/* قائمة التواصل */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 400px;
+}
+
+.contact-list li {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.contact-list a {
+  color: #f0f0f0;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  color: #00c3ff;
+}
+
+/* زر السيرة الذاتية */
+.cv-button {
+  display: inline-block;
+  background-color: #00c3ff;
+  color: #063b5b;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 17px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cv-button:hover {
+  background-color: #0099cc;
+  transform: scale(1.05);
+}
+
+/* أزرار التواصل الاجتماعي */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.social-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-btn.facebook {
+  background-color: #1877f2;
+  color: white;
+}
+
+.social-btn.instagram {
+  background-color: #e1306c;
+  color: white;
+}
+
+.social-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* تأثير الظهور */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
